@@ -1,0 +1,6 @@
+{
+  "name": "AI LifeOS",
+  "description": "All-in-One Intelligent Personal Operating System with Gemini AI Orchestration, Tasks, Smart Calendar, Notes, RAG Documents, Personal Memory, Reminders, and Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
